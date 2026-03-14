@@ -1,0 +1,86 @@
+AI Prompt Pricing Calculator
+
+A simple React app that helps creators estimate the price and tier of AI prompts using a short scoring quiz.
+
+Features
+
+Prompt pricing calculator
+
+5-question scoring system
+
+Automatic tier suggestion (Free, Starter, Pro, Premium)
+
+Suggested prompt price
+
+Inventory system to save prompts
+
+Remove prompts from inventory
+
+How It Works
+
+Enter a prompt Text.
+
+Click Start.
+
+Answer 5 questions about the prompt:
+
+Specificity
+
+Complexity
+
+Buyer audience
+
+Value created
+
+Verification quality
+
+The app calculates:
+
+Prompt score
+
+Suggested tier
+
+Recommended price
+
+Save prompts in Inventory.
+
+Project Structure
+pricing-app
+│
+├── public
+├── src
+│   ├── assets
+│   ├── App.jsx
+│   ├── PricingCalculator.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── package.json
+├── vite.config.js
+└── README.md
+
+Installation
+
+install dependencies.
+
+Install Node.js
+
+Open cmd inside Prompt Project folder
+
+npm create vite@latest prompt-pricing-calculator
+
+Framework: React
+Variant: JavaScript
+
+npm install
+
+Run the App
+npm run dev
+
+Output:
+
+VITE v5.x  ready
+
+Local: http://localhost:5173/
+
+Run the url
